@@ -1,0 +1,7 @@
+dimension,series,agent_samples,min_clearance_m,agent,loop_time_s,matlab_column,affected_agents,negative_samples
+2,state,36100,0.207224744,31,15.60,314,0,0
+2,log,36100,0.197142585,31,15.60,314,0,0
+2,display,36100,-0.436589753,31,16.00,322,2,40
+3,state,44100,1.319056969,54,15.00,302,0,0
+3,log,44100,1.309655115,54,15.00,302,0,0
+3,display,44100,1.009690966,16,16.20,326,0,0
